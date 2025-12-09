@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chef Nour | Seafood & Fish Menu</title>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Chef Nour</div>
+
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#order" class="btn">Order Online</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Welcome to <span>Chef Nour</span></h1>
+      <h3>Your Favorite Seafood & Fish Restaurant</h3>
+      <p>Freshly prepared fish dishes, expertly crafted for every seafood lover.</p>
+      <a href="#menu" class="btn primary">View Our Menu</a>
+    </div>
+    <div class="hero-image">
+      <!-- Replace with your own image -->
+      <img src="445388828_989100259238750_8101747154827068021_n.jpg" alt="Chef Nour - Fish & Seafood">
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="section">
+    <h2 class="section-title">Our Menu</h2>
+
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>Grilled Salmon</h3>
+        <p>A rich and flavorful grilled salmon, served with a side of vegetables and a creamy sauce.</p>
+        <span class="price">$24.99</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>Fish Tacos</h3>
+        <p>Fresh fish fillets with crispy taco shells, topped with homemade slaw and spicy sauce.</p>
+        <span class="price">$15.99</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>Seafood Paella</h3>
+        <p>A traditional Spanish dish with shrimp, mussels, and fish, cooked with saffron rice.</p>
+        <span class="price">$28.99</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>Lobster Bisque</h3>
+        <p>Luxurious lobster bisque, rich and creamy, garnished with a touch of herbs.</p>
+        <span class="price">$18.99</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Chef Nour</h2>
+    <p class="section-text">
+      Chef Nour is passionate about serving the freshest and most flavorful fish and seafood. With years of culinary
+      experience, Chef Nour crafts each dish to perfection, making it a memorable experience for every guest. At Chef Nour's,
+      we believe in quality, authenticity, and the love of seafood.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-text">
+      For inquiries, reservations, or catering requests, feel free to get in touch with us.
+    </p>
+
+    <div class="contact-info">
+      <p><i class="fa-solid fa-envelope"></i> contact@chefnour.com</p>
+      <p><i class="fa-solid fa-phone"></i> +123 456 7890</p>
+    </div>
+
+    <div class="map-container">
+      <p>Google Map Embed Here (Your location)</p>
+    </div>
+  </section>
+
+  <!-- ORDER ONLINE -->
+  <section id="order" class="section">
+    <h2 class="section-title">Order Online</h2>
+    <p class="section-text">
+      Craving seafood? Order online now and enjoy the freshest fish dishes delivered to your door.
+    </p>
+    <a href="mailto:order@chefnour.com" class="btn primary">Place Your Order</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year"></span> Chef Nour. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
